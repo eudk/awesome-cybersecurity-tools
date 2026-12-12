@@ -331,6 +331,7 @@ Use your browser’s find (Ctrl+F or Cmd+F) or jump via the table:
 - [Photon](https://github.com/s0md3v/Photon) [F] — Fast crawler for intel.
 - [MISP](https://www.misp-project.org) [F] — Threat intel platform for IOCs.
 - [OpenCTI](https://www.opencti.io) [F] — Threat intel knowledge base.
+- [UserSearch](https://usersearch.com/) [F/C] — Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 [Back to Top](#navigation)
 
