@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-label="Assess: Map it, scan it, test it. Recon through web and API testing.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cf222e" stop-opacity="0.16"/><stop offset="0.45" stop-color="#cf222e" stop-opacity="0.04"/><stop offset="1" stop-color="#cf222e" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="92" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="92" fill="#ffffff"/>
+<rect width="1200" height="92" fill="url(#bg)"/>
+<rect width="6" height="92" fill="#cf222e"/>
+</g>
+<text x="36" y="57" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" font-weight="700" fill="#cf222e" text-anchor="start">02</text>
+<path d="M92 26V66" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="112" y="43" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="1.5">ASSESS</text>
+<text x="112" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Map it, scan it, test it. Recon through web and API testing.</text>
+<rect x="1112" y="18" width="56" height="56" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(1140 46)" fill="none" stroke="#cf222e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-3" cy="-3" r="12"/><path d="M6 6L17 17"/><path d="M-3 -8V2M-8 -3H2"/></g>
+<rect x="0.5" y="0.5" width="1199" height="91" rx="12" fill="none" stroke="#d1d9e0"/>
+</svg>

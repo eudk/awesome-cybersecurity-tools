@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-label="Build: Ship it secure. Code, identity, pipelines, cloud, containers and AI systems.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8250df" stop-opacity="0.16"/><stop offset="0.45" stop-color="#8250df" stop-opacity="0.04"/><stop offset="1" stop-color="#8250df" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="92" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="92" fill="#ffffff"/>
+<rect width="1200" height="92" fill="url(#bg)"/>
+<rect width="6" height="92" fill="#8250df"/>
+</g>
+<text x="36" y="57" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" font-weight="700" fill="#8250df" text-anchor="start">04</text>
+<path d="M92 26V66" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="112" y="43" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="1.5">BUILD</text>
+<text x="112" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Ship it secure. Code, identity, pipelines, cloud, containers and AI systems.</text>
+<rect x="1112" y="18" width="56" height="56" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(1140 46)" fill="none" stroke="#8250df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -18L15.6 -9V9L0 18L-15.6 9V-9Z"/><path d="M-15.6 -9L0 0L15.6 -9M0 0V18"/></g>
+<rect x="0.5" y="0.5" width="1199" height="91" rx="12" fill="none" stroke="#d1d9e0"/>
+</svg>
