@@ -819,6 +819,7 @@ Learn these first. Each one is the default answer in its area, and each appears 
 - [NetBird](https://github.com/netbirdio/netbird) `freemium` — WireGuard overlay network with SSO, MFA and access policies.
 - [Nebula](https://github.com/slackhq/nebula) — Certificate-based overlay network.
 - [OpenZiti](https://github.com/openziti/ziti) — Zero-trust networking you can embed in applications.
+- [rstream](https://github.com/rstreamlabs/rstream-go) `freemium` — Go SDK and CLI for connecting authenticated clients to individual private services by name through outbound tunnels.
 - [WireGuard](https://www.wireguard.com) — The small, modern VPN protocol most of the above build on.
 - [SPIRE](https://github.com/spiffe/spire) — SPIFFE workload identity: short-lived cryptographic identities for services.
 
