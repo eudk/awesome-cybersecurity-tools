@@ -168,6 +168,7 @@ Learn these first. Each one is the default answer in its area, and each appears 
 - [reconFTW](https://github.com/six2dez/reconftw) — Chains the best recon tools into one automated pipeline.
 - [reNgine](https://github.com/yogeshojha/rengine) — Recon framework with a web UI, scheduling and continuous monitoring.
 - [theHarvester](https://github.com/laramies/theHarvester) — Emails, names, subdomains and IPs from public sources.
+- [Lonkero](https://login.bountyy.fi/) `paid` — Attack surface mapping with version fingerprinting and known-exploited vulnerability matching.
 
 ### Internet search engines
 
