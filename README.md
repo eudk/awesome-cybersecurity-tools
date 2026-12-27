@@ -758,6 +758,7 @@ Learn these first. Each one is the default answer in its area, and each appears 
 - [CWE Top 25](https://cwe.mitre.org/top25/) — The most dangerous software weaknesses, ranked by real-world data.
 - [NIST SSDF (SP 800-218)](https://csrc.nist.gov/pubs/sp/800/218/final) — Secure software development framework.
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) — Score a site's security headers and get fixes.
+- [HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) — Grades response headers and suggests Nginx and Apache directives for missing headers.
 - [CSP Evaluator](https://csp-evaluator.withgoogle.com) — Check whether a Content Security Policy can be bypassed.
 - [CISA Secure by Design](https://www.cisa.gov/resources-tools/resources/secure-by-design) — What vendors are being asked to build in by default, with concrete pledges.
 
