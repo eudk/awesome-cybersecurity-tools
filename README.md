@@ -409,6 +409,7 @@ Learn these first. Each one is the default answer in its area, and each appears 
 - [Zircolite](https://github.com/wagga40/Zircolite) — Run Sigma rules directly against EVTX, auditd and Sysmon for Linux logs.
 - [APT-Hunter](https://github.com/ahmedkhlief/APT-Hunter) — Threat hunting over Windows event logs.
 - [DeepBlueCLI](https://github.com/sans-blue-team/DeepBlueCLI) — PowerShell event log triage; old but still taught everywhere.
+- [SiemTool](https://github.com/sr00t3d/siemtool) — Browser extension that translates an indicator into copy-ready queries for seven SIEMs (Wazuh, Splunk, Sentinel, QRadar, Elastic, Chronicle, LogScale) and checks IP, domain and hash reputation from the side panel.
 
 ### Emulation & validation
 
