@@ -467,6 +467,7 @@ Learn these first. Each one is the default answer in its area, and each appears 
 - [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit) — Command-line file system forensics.
 - [bulk_extractor](https://github.com/simsong/bulk_extractor) — Carve emails, URLs, card numbers and other features from raw data.
 - [TestDisk / PhotoRec](https://www.cgsecurity.org) — Recover lost partitions and files.
+- [Card Lifeboat](https://cardlifeboat.com/) `freemium` — Recover deleted photos and videos from SD cards and USB sticks, with previews (Windows scans card image files only).
 
 ### Memory
 
