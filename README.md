@@ -894,6 +894,7 @@ Learn these first. Each one is the default answer in its area, and each appears 
 - [cargo-audit](https://github.com/rustsec/rustsec) — Audit Rust crates against the RustSec database.
 - [Retire.js](https://github.com/RetireJS/retire.js) — Detect JavaScript libraries with known vulnerabilities.
 - [Snyk CLI](https://github.com/snyk/cli) `freemium` — SCA, container and IaC testing with a free tier.
+- [Molosk](https://molosk.com) `freemium` — Dependency reputation scores (0-100) with a 3D dependency map and a local scanner with 84 rules across 8 package ecosystems.
 
 ### Malicious packages
 
